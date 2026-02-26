@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PeselValidatorTests.cs", "PeselValidatorTests.cs\PeselValidatorTests.cs.csproj", "{1C6CAC3C-A900-4F1D-961A-F60F25C18DCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{9BD0ED07-C1B4-4524-9744-D44C9FC7E98E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C6CAC3C-A900-4F1D-961A-F60F25C18DCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C6CAC3C-A900-4F1D-961A-F60F25C18DCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C6CAC3C-A900-4F1D-961A-F60F25C18DCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C6CAC3C-A900-4F1D-961A-F60F25C18DCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BD0ED07-C1B4-4524-9744-D44C9FC7E98E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BD0ED07-C1B4-4524-9744-D44C9FC7E98E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BD0ED07-C1B4-4524-9744-D44C9FC7E98E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BD0ED07-C1B4-4524-9744-D44C9FC7E98E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
